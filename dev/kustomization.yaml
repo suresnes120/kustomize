@@ -5,7 +5,7 @@ images:
   # Ici on ne change pas le repository, seulement la version (newTag)
   - name: ghcr.io/suresnes120/spring-petclinic
     newName: ghcr.io/suresnes120/spring-petclinic
-    newTag: 4.0.1
+    newTag: 4.0.1-SNAPSHOT
 
 # Référencer la baseline (réutiliser tous les manifests de base/)
 resources:
